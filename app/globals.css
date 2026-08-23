@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Self-hosted via @fontsource — no external font requests at runtime,
+   which keeps the app reliable on Vercel with no third-party dependency. */
+@import "@fontsource/fraunces/600.css";
+@import "@fontsource/fraunces/600-italic.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+:root {
+  --font-fraunces: "Fraunces", serif;
+  --font-inter: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #f1efe8;
+  color: #1b1a16;
+}
+
+body {
+  font-family: var(--font-inter);
+}
+
+::selection {
+  background-color: #e4c9c4;
+  color: #1b1a16;
+}
+
+/* Visible keyboard focus everywhere, not just on inputs. */
+:focus-visible {
+  outline: 2px solid #b23a2e;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
